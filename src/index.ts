@@ -20,6 +20,8 @@ const feeds: string[] = [
   "design",
   "devops",
   "data",
+  "dev",
+  "infosec",
 ];
 
 type NewsWithDate = News & { date: string };
